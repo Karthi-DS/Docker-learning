@@ -1,0 +1,26 @@
+Containerization 
+    -- solves compatability issues for developers and teams.
+    -- it will bundle the services(PostgreSQL, redis... etc).
+    -- running instance image is container.
+
+Docker Hub
+    -- Where we can get official images for services(Docker Registeries).
+
+Port Binding
+    -- By default container will run in closed docker network
+    -- We need to expose that port to host(local)
+    -- we need to bind a port 
+
+Docker Registeries
+    -- A service providing storage.
+    -- Collection of repository.
+
+Docker repository
+    -- Collection of related images with same name but different versions of it.
+
+Dockerfile
+    -- commands to create image for application.
+
+Base image
+    -- DockerFiles start from a parent image or base image
+    -- It is a docker image your image is based on

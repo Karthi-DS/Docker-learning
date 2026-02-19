@@ -1,0 +1,30 @@
+docker ps -- to see what are the images running locally.
+
+docker ps -a -- shows all containers
+
+docker images -- to see what are the images we have locally.
+
+docker pull image -- pull latest image
+
+docker pull image:tag -- pull image with specified tag(version).
+
+docker run image:tag -- (implicitly pull the image if it doesn't have any..) runs the image and create a new container with random name for it.
+
+docker run -d image:tag -- don't block the container.
+
+docker logs containerId -- retrieve the logs of the specific container.
+
+docker stop containerId -- stops the container
+
+docker run -p {host port}:{container port} image:tag
+
+docker start containerId -- restart the existing container
+
+docker run --name {your-name} -d -p {host port}:{container port} image:tag  -- you can explicitly give the name for container.
+
+
+
+
+
+
+
